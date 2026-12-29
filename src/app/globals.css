@@ -49,6 +49,7 @@
   h2,
   h3 {
     @apply font-display font-normal text-balance;
+    overflow-wrap: anywhere;
     letter-spacing: -0.022em;
   }
   h3 {
@@ -77,6 +78,9 @@
     color: var(--color-night);
   }
 }
+
+/* Celular deitado: pouca altura */
+@custom-variant short (@media (max-height: 500px));
 
 @utility wrap {
   width: 100%;

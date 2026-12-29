@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:pages": "node scripts/pages-images.mjs && GITHUB_PAGES=true next build",
     "start": "next start",
     "lint": "eslint"
   },

@@ -8,13 +8,13 @@ import { images } from "@/data/images";
 export function Hero() {
   return (
     <section className="grid lg:min-h-[min(calc(100svh-5rem),52rem)] lg:grid-cols-[minmax(0,1.04fr)_minmax(0,1fr)]">
-      <div className="wrap-start flex flex-col justify-center py-7 md:py-16 lg:py-12">
-        <h1 className="text-h1">Volte a sorrir com confiança.</h1>
-        <p className="mt-5 max-w-[34ch] md:mt-7 text-lead text-slate">
+      <div className="wrap-start flex flex-col justify-center py-7 md:py-16 lg:py-12 short:py-3">
+        <h1 className="text-h1 short:text-h2">Volte a sorrir com confiança.</h1>
+        <p className="mt-5 max-w-[34ch] md:mt-7 short:mt-3 short:max-w-none text-lead text-slate">
           Cuidado especializado em implantes dentários e saúde bucal, com atendimento humanizado em
           Curitiba.
         </p>
-        <div className="mt-6 flex flex-col gap-x-8 gap-y-1 md:mt-8 sm:flex-row sm:items-center lg:flex-col lg:items-start xl:flex-row xl:items-center">
+        <div className="mt-6 flex flex-col gap-x-8 gap-y-1 md:mt-8 short:mt-4 sm:flex-row sm:items-center lg:flex-col lg:items-start xl:flex-row xl:items-center">
           <WhatsappButton>Agendar minha avaliação</WhatsappButton>
           <Link href="/sobre" className="text-link justify-center text-indigo">
             Conheça o instituto

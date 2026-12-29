@@ -37,7 +37,7 @@ function ImplantDiagram({ className }: { className?: string }) {
         fill="#fff"
       />
       {/* a partir do tablet: linhas até os nomes ao lado */}
-      <path className="max-md:hidden" d="M261 110H400M226 236H400M224 350H400" stroke="#fff" strokeWidth="1.25" />
+      <path className="max-md:hidden" d="M258 85H400M226 236H400M221 390H400" stroke="#fff" strokeWidth="1.25" />
       {/* celular: números que correspondem à lista abaixo */}
       <g className="md:hidden" fontFamily="var(--font-dm-sans)" fontSize="19" fontWeight="600" textAnchor="middle" fill="#fff">
         <circle cx="200" cy="146" r="18" fill="#434c92" />
@@ -53,9 +53,9 @@ function ImplantDiagram({ className }: { className?: string }) {
 
 /* "at" é a altura da linha no desenho, em % do viewBox */
 const parts = [
-  { name: "Coroa", text: "É o dente que aparece, feito para combinar com os seus.", at: "22%" },
+  { name: "Coroa", text: "É o dente que aparece, feito para combinar com os seus.", at: "17%" },
   { name: "Pilar", text: "Liga o implante à prótese, atravessando a gengiva.", at: "47.2%" },
-  { name: "Implante", text: "Fica no osso e faz o papel da raiz.", at: "70%" },
+  { name: "Implante", text: "Fica no osso e faz o papel da raiz.", at: "78%" },
 ];
 
 /** Desenho com o nome de cada peça ao lado dela. No celular, vira desenho e lista numerada. */

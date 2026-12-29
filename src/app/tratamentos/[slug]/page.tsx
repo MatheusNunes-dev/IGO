@@ -68,7 +68,7 @@ export default async function TreatmentPage({ params }: PageProps<"/tratamentos/
           ))}
         </div>
         <aside aria-label="Agendamento" className="lg:col-span-4 lg:col-start-9">
-          <div className="bg-mist p-7 lg:sticky lg:top-28 lg:p-9">
+          <div className="bg-mist p-7 lg:sticky lg:top-28 lg:p-6 xl:p-9">
             <p className="font-display text-h3">Cada caso começa por uma avaliação.</p>
             <p className="mt-3 text-slate">
               É nela que o dentista verifica se este tratamento é indicado para você.

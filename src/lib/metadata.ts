@@ -24,7 +24,7 @@ export function pageMetadata({
       url: siteUrl ? path : undefined,
       images: [
         {
-          url: "/opengraph-image",
+          url: "/opengraph-image.png",
           width: 1200,
           height: 630,
           alt: "IGO Instituto Guskuma de Odontologia: implantes dentários em Curitiba",

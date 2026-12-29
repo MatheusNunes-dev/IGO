@@ -8,7 +8,7 @@ import { NavLink } from "./NavLink";
 export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-ink/10 bg-paper">
-      <div className="wrap flex h-[4.5rem] items-center justify-between gap-6 xl:h-20">
+      <div className="wrap flex h-[4.5rem] items-center justify-between gap-6 short:h-14 xl:h-20">
         <Link href="/" className="flex min-h-12 items-center text-brand">
           <Logo className="h-9 xl:h-10" />
         </Link>

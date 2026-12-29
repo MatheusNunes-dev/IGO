@@ -6,6 +6,7 @@ Site institucional (proposta de redesign). Next.js 16 App Router, React 19, Type
 
 ## Comandos
 - `npm run dev`: desenvolvimento. Mostra os avisos "Pendente: ...", que não aparecem em produção.
+- `npm run build:pages`: versão estática para o GitHub Pages (`GITHUB_PAGES=true`, publicada por `.github/workflows/pages.yml`).
 - `npm run lint`, `npx tsc --noEmit`, `npm run build`, `npm start`
 
 ## Onde fica cada coisa

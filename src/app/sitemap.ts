@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { nav, siteUrl } from "@/config/site";
 import { treatments } from "@/data/treatments";
 
+export const dynamic = "force-static";
+
 /** Vazio até o domínio final ser configurado. */
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!siteUrl) return [];
